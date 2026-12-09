@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-jose[cryptography]
+python-multipart
+email-validator
+python-dotenv
+pwdlib[argon2]
+pytest
+httpx
