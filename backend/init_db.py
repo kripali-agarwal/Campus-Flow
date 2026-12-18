@@ -1,6 +1,6 @@
 
 from app.db.database import Base, engine, SessionLocal
-from app.models import User, Role, Department
+from app.models import User, Role, Department, Request, RequestApproval
 from app.core.security import get_password_hash
 
 
